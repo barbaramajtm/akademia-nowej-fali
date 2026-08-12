@@ -14,7 +14,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'wlos-budowa-podsumowanie',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'ph-jak-wplywa-na-wlos',
@@ -25,7 +25,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'ph-co-oznacza-ph',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'ph-preparaty-fryzjerskie',
@@ -36,7 +36,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'ph-jak-wplywa-na-wlos',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'ph-przywracanie-ph-po-zabiegu',
@@ -47,7 +47,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'ph-preparaty-fryzjerskie',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'ph-koloryzacja',
@@ -58,7 +58,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'ph-przywracanie-ph-po-zabiegu',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'ph-rozjasnianie',
@@ -69,7 +69,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'ph-koloryzacja',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'ph-szampony',
@@ -80,7 +80,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'ph-rozjasnianie',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'ph-odzywki-i-maski',
@@ -91,7 +91,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'ph-szampony',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'ph-produkty-zakwaszajace',
@@ -102,7 +102,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'ph-odzywki-i-maski',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'ph-podsumowanie-modulu',
@@ -113,7 +113,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'ph-produkty-zakwaszajace',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'wlos-z-czego-sklada-sie',
@@ -122,9 +122,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Budowa i skład włosa',
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'intelligent-rozmowa',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Najpierw ukończ: Rozmowa i domknięcie'
   },
   {
     id: 'wlos-oslonka-kora-rdzen',
@@ -133,9 +133,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Budowa i skład włosa',
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'wlos-z-czego-sklada-sie',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Najpierw ukończ: Z czego składa się włos?'
   },
   {
     id: 'wlos-keratyna-rusztowanie',
@@ -144,9 +144,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Budowa i skład włosa',
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'wlos-oslonka-kora-rdzen',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Najpierw ukończ: Osłonka, kora i rdzeń'
   },
   {
     id: 'wlos-czesci-wlosa',
@@ -155,9 +155,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Budowa i skład włosa',
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'wlos-keratyna-rusztowanie',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Najpierw ukończ: Keratyna — rusztowanie włosa'
   },
   {
     id: 'wlos-wlasciwosci-fizyczne',
@@ -166,9 +166,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Budowa i skład włosa',
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'wlos-czesci-wlosa',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Najpierw ukończ: Łodyga, korzeń, cebulka'
   },
   {
     id: 'wlos-cykl-wzrostu',
@@ -177,9 +177,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Budowa i skład włosa',
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'wlos-wlasciwosci-fizyczne',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Najpierw ukończ: Właściwości fizyczne włosa'
   },
   {
     id: 'wlos-budowa-podsumowanie',
@@ -188,9 +188,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Budowa i skład włosa',
     moduleSubtitle: 'Podsumowanie',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'wlos-cykl-wzrostu',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Najpierw ukończ: Cykl wzrostu włosa'
   },
   {
     id: 'joico-kpak-co-to',
@@ -474,7 +474,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'ph-podsumowanie-modulu',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'lesson-n2-liczba-przed-separatorem',
@@ -485,7 +485,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'lesson-n1-numer-farby',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'lesson-n3-skala-poziomow',
@@ -496,7 +496,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'lesson-n2-liczba-przed-separatorem',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'lesson-n4-refleks-glowny',
@@ -507,7 +507,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'lesson-n3-skala-poziomow',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'lesson-n5-refleks-dodatkowy',
@@ -518,7 +518,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'lesson-n4-refleks-glowny',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'lesson-n6-kolejnosc-refleksow',
@@ -529,7 +529,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'lesson-n5-refleks-dodatkowy',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'lesson-n7-podwojny-refleks',
@@ -540,7 +540,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'lesson-n6-kolejnosc-refleksow',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'lesson-n8-czytanie-numeru',
@@ -551,7 +551,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'lesson-n7-podwojny-refleks',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'lesson-n9-separatory',
@@ -562,7 +562,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'lesson-n8-czytanie-numeru',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'lesson-n10-legenda-producenta',
@@ -573,7 +573,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'lesson-n9-separatory',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'lesson-n11-rozpoznawanie-poziomow',
@@ -584,7 +584,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'lesson-n10-legenda-producenta',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'lesson-n12-poziom-a-refleks',
@@ -595,7 +595,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'lesson-n11-rozpoznawanie-poziomow',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'lesson-n13-sytuacje-kolorystyczne',
@@ -606,7 +606,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'lesson-n12-poziom-a-refleks',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'lesson-n14-naturalny-odrost',
@@ -617,7 +617,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'lesson-n13-sytuacje-kolorystyczne',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'lesson-n15-kolor-kosmetyczny',
@@ -628,7 +628,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'lesson-n14-naturalny-odrost',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'lesson-n16-rozjasnione-strefy',
@@ -639,7 +639,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'lesson-n15-kolor-kosmetyczny',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'lesson-n17-procent-siwizny',
@@ -650,7 +650,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'lesson-n16-rozjasnione-strefy',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'lesson-n18-pelna-diagnoza-koloru',
@@ -661,7 +661,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'lesson-n17-procent-siwizny',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'lesson-n19-powtorka-mieszana',
@@ -672,7 +672,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'lesson-n18-pelna-diagnoza-koloru',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'lesson-n20-sprawdzian-modulu',
@@ -683,7 +683,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'lesson-n19-powtorka-mieszana',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'oksydant-proporcja-11-5',
@@ -694,7 +694,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'lesson-n20-sprawdzian-modulu',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'oksydant-gramy-szybko',
@@ -705,7 +705,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'oksydant-proporcja-11-5',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'oksydant-polka-stezen',
@@ -716,7 +716,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'oksydant-gramy-szybko',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'oksydant-mieszanie-7',
@@ -727,7 +727,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'oksydant-polka-stezen',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'oksydant-sprawdzian',
@@ -738,7 +738,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'oksydant-mieszanie-7',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'wlos-ksztalt-co-utrzymuje',
@@ -749,7 +749,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'oksydant-sprawdzian',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'wlos-ksztalt-wodorowe',
@@ -760,7 +760,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'wlos-ksztalt-co-utrzymuje',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'wlos-ksztalt-wilgoc-cieplo',
@@ -771,7 +771,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'wlos-ksztalt-wodorowe',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'wlos-ksztalt-skret-po-walkach',
@@ -782,7 +782,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'wlos-ksztalt-wilgoc-cieplo',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'wlos-ksztalt-siarkowe',
@@ -793,7 +793,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'wlos-ksztalt-skret-po-walkach',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'wlos-ksztalt-redukcja-utrwalenie',
@@ -804,7 +804,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'wlos-ksztalt-siarkowe',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'wlos-ksztalt-czasowa-czy-chemiczna',
@@ -815,7 +815,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'wlos-ksztalt-redukcja-utrwalenie',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'wlos-kolor-melanina',
@@ -826,7 +826,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'wlos-oslonka-kora-rdzen',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'wlos-kolor-kolo-barw',
@@ -837,7 +837,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'wlos-kolor-melanina',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'wlos-kolor-neutralizacja',
@@ -848,7 +848,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'wlos-kolor-kolo-barw',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'wlos-kolor-chlonnosc',
@@ -859,7 +859,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'wlos-kolor-neutralizacja',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'wlos-kolor-ton-w-ton-plukanka',
@@ -870,7 +870,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'wlos-kolor-chlonnosc',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'wlos-kolor-roslinna-vs-oksydacyjna',
@@ -881,7 +881,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'wlos-kolor-ton-w-ton-plukanka',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'trwala-wodna-czy-trwala',
@@ -892,7 +892,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'wlos-ksztalt-redukcja-utrwalenie',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'trwala-mycie-przed-po',
@@ -903,7 +903,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'trwala-wodna-czy-trwala',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'trwala-techniki-nawijania',
@@ -914,7 +914,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'trwala-mycie-przed-po',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'trwala-srednica-walkow',
@@ -925,7 +925,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'trwala-techniki-nawijania',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'trwala-przybory-i-przebieg',
@@ -936,7 +936,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'trwala-srednica-walkow',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'trwala-trwalosc-ulozenia',
@@ -947,7 +947,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'trwala-przybory-i-przebieg',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'bhp-po-co-higiena',
@@ -957,7 +957,7 @@ window.LessonsCatalog = [
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'bhp-dezynfekcja-sterylizacja',
@@ -968,7 +968,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'bhp-po-co-higiena',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'bhp-miejsca-ryzyka',
@@ -979,7 +979,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'bhp-dezynfekcja-sterylizacja',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'bhp-urzadzenia-prad',
@@ -990,7 +990,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'bhp-miejsca-ryzyka',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'bhp-salon-pracownik',
@@ -1001,7 +1001,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'bhp-urzadzenia-prad',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'bhp-klient-choroby-alergie',
@@ -1012,7 +1012,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'bhp-salon-pracownik',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'strzyz-techniki-lista',
@@ -1022,7 +1022,7 @@ window.LessonsCatalog = [
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'strzyz-degazowanie',
@@ -1033,7 +1033,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'strzyz-techniki-lista',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'strzyz-cieniowanie',
@@ -1044,7 +1044,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'strzyz-degazowanie',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'strzyz-rodzaje-nozyczek',
@@ -1055,7 +1055,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'strzyz-cieniowanie',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'strzyz-maszynki',
@@ -1066,7 +1066,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'strzyz-rodzaje-nozyczek',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'strzyz-grzebienie-konserwacja',
@@ -1077,7 +1077,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'strzyz-maszynki',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'prostowanie-sposoby',
@@ -1088,7 +1088,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'strzyz-grzebienie-konserwacja',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'prostowanie-prostownica-efekt',
@@ -1099,7 +1099,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'prostowanie-sposoby',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'prostowanie-plytki-temperatura',
@@ -1110,7 +1110,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'prostowanie-prostownica-efekt',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'prostowanie-suche-mokre',
@@ -1121,7 +1121,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'prostowanie-plytki-temperatura',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'prostowanie-chemiczne-mostki',
@@ -1132,7 +1132,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'prostowanie-suche-mokre',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'balejaz-co-to',
@@ -1143,7 +1143,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'prostowanie-chemiczne-mostki',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'balejaz-wybrane-pasma',
@@ -1154,7 +1154,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'balejaz-co-to',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'balejaz-piec-krokow',
@@ -1165,7 +1165,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'balejaz-wybrane-pasma',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'balejaz-produkt-i-folia',
@@ -1176,7 +1176,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'balejaz-piec-krokow',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   },
   {
     id: 'balejaz-konsultacja',
@@ -1187,7 +1187,7 @@ window.LessonsCatalog = [
     rewardLabel: 'do 75 Kosmyków',
     locked: true,
     requiresLessonId: 'balejaz-produkt-i-folia',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji (JOICO i Intelligent)'
+    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
   }
 
 ];
