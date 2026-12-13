@@ -23,4 +23,4 @@
 - Nie porównywać marketingowo z Olaplexem („tylko lepsze”).
 - Preferować `…ladniejsza-wersja.pdf` przy treściach; procedurę trzymać zgodnie z `…instrukcja-wykonania.pdf`.
 - W `LessonsModuleOrder`: `joico-kpak` → `intelligent-babilon` → …
-- Odblokowanie: K-PAK start; Intelligent po `joico-kpak-rozmowa`; pozostałe moduły na razie zablokowane.
+- Odblokowanie: K-PAK start; dalsze lekcje i moduły po `requiresLessonId` (bez twardego „Wkrótce”).

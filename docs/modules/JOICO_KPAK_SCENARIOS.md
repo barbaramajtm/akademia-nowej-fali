@@ -20,7 +20,7 @@
 | `joico-kpak-scenki-salonu` | Scenki przy fotelu — K-PAK |
 | `joico-kpak-rozmowa` | Rozmowa i technologie |
 
-Kolejność w akademii: **JOICO K-PAK → Babilon Intelligent → …** (pozostałe moduły na razie zablokowane).
+Kolejność w akademii: **JOICO K-PAK → Babilon Intelligent → budowa włosa → pH → numeracja → …** (kolejne moduły odblokowują się po ukończeniu poprzednich).
 
 ## Akcent dydaktyczny
 
