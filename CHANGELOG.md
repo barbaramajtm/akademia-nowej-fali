@@ -2,8 +2,17 @@
 
 Format oparty na datach. Najnowsze wpisy na górze.
 
-## 2026-08-12 — Odblokowana budowa włosa
+## 2026-12-13 — Odblokowana cała akademia (lekcja po lekcji)
 
+### Zmieniono
+- Usunięto twarde `locked: true` / „Wkrótce…” ze wszystkich lekcji
+- Ścieżka nadal sekwencyjna: ukończenie jednej odblokowuje następną (`requiresLessonId`)
+- Dopięte starty BHP i strzyżenia oraz kolejność teoria → trwała zgodnie z `LessonsModuleOrder`
+- Start akademii: nadal `joico-kpak-co-to`
+
+---
+
+## 2026-08-12 — Odblokowana budowa włosa
 ### Zmieniono
 - Moduł `wlos-kolor` (budowa i skład włosa): `locked: false` — odblokuje się po `intelligent-rozmowa`
 - Pozostałe moduły nadal zablokowane („Wkrótce — na razie uczysz się regeneracji i budowy włosa”)

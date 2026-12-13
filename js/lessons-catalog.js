@@ -12,9 +12,9 @@ window.LessonsCatalog = [
     moduleTitle: 'pH we fryzjerstwie',
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'wlos-budowa-podsumowanie',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Budowa włosa — podsumowanie'
   },
   {
     id: 'ph-jak-wplywa-na-wlos',
@@ -23,9 +23,9 @@ window.LessonsCatalog = [
     moduleTitle: 'pH we fryzjerstwie',
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'ph-co-oznacza-ph',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Co oznacza pH?'
   },
   {
     id: 'ph-preparaty-fryzjerskie',
@@ -34,9 +34,9 @@ window.LessonsCatalog = [
     moduleTitle: 'pH we fryzjerstwie',
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'ph-jak-wplywa-na-wlos',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Jak pH wpływa na włos?'
   },
   {
     id: 'ph-przywracanie-ph-po-zabiegu',
@@ -45,9 +45,9 @@ window.LessonsCatalog = [
     moduleTitle: 'pH we fryzjerstwie',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'ph-preparaty-fryzjerskie',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Jakie pH mają preparaty fryzjerskie?'
   },
   {
     id: 'ph-koloryzacja',
@@ -56,9 +56,9 @@ window.LessonsCatalog = [
     moduleTitle: 'pH we fryzjerstwie',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'ph-przywracanie-ph-po-zabiegu',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Dlaczego po zabiegu trzeba przywrócić właściwe pH?'
   },
   {
     id: 'ph-rozjasnianie',
@@ -67,9 +67,9 @@ window.LessonsCatalog = [
     moduleTitle: 'pH we fryzjerstwie',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'ph-koloryzacja',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: pH podczas koloryzacji'
   },
   {
     id: 'ph-szampony',
@@ -78,9 +78,9 @@ window.LessonsCatalog = [
     moduleTitle: 'pH we fryzjerstwie',
     moduleSubtitle: 'Pielęgnacja',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'ph-rozjasnianie',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: pH podczas rozjaśniania'
   },
   {
     id: 'ph-odzywki-i-maski',
@@ -89,9 +89,9 @@ window.LessonsCatalog = [
     moduleTitle: 'pH we fryzjerstwie',
     moduleSubtitle: 'Pielęgnacja',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'ph-szampony',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: pH szamponów'
   },
   {
     id: 'ph-produkty-zakwaszajace',
@@ -100,9 +100,9 @@ window.LessonsCatalog = [
     moduleTitle: 'pH we fryzjerstwie',
     moduleSubtitle: 'Pielęgnacja',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'ph-odzywki-i-maski',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: pH odżywek i masek'
   },
   {
     id: 'ph-podsumowanie-modulu',
@@ -111,9 +111,9 @@ window.LessonsCatalog = [
     moduleTitle: 'pH we fryzjerstwie',
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'ph-produkty-zakwaszajace',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: pH produktów zakwaszających'
   },
   {
     id: 'wlos-z-czego-sklada-sie',
@@ -472,9 +472,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Numeracja farb i diagnoza koloru',
     moduleSubtitle: 'Odczyt numeru',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'ph-podsumowanie-modulu',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Podsumowanie modułu pH'
   },
   {
     id: 'lesson-n2-liczba-przed-separatorem',
@@ -483,9 +483,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Numeracja farb i diagnoza koloru',
     moduleSubtitle: 'Odczyt numeru',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'lesson-n1-numer-farby',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Co widać w numerze farby'
   },
   {
     id: 'lesson-n3-skala-poziomow',
@@ -494,9 +494,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Numeracja farb i diagnoza koloru',
     moduleSubtitle: 'Odczyt numeru',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'lesson-n2-liczba-przed-separatorem',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Liczba przed separatorem'
   },
   {
     id: 'lesson-n4-refleks-glowny',
@@ -505,9 +505,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Numeracja farb i diagnoza koloru',
     moduleSubtitle: 'Odczyt numeru',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'lesson-n3-skala-poziomow',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Skala poziomów 1–10'
   },
   {
     id: 'lesson-n5-refleks-dodatkowy',
@@ -516,9 +516,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Numeracja farb i diagnoza koloru',
     moduleSubtitle: 'Odczyt numeru',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'lesson-n4-refleks-glowny',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Pierwsza cyfra po separatorze'
   },
   {
     id: 'lesson-n6-kolejnosc-refleksow',
@@ -527,9 +527,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Numeracja farb i diagnoza koloru',
     moduleSubtitle: 'Odczyt numeru',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'lesson-n5-refleks-dodatkowy',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Druga cyfra po separatorze'
   },
   {
     id: 'lesson-n7-podwojny-refleks',
@@ -538,9 +538,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Numeracja farb i diagnoza koloru',
     moduleSubtitle: 'Odczyt numeru',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'lesson-n6-kolejnosc-refleksow',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Dlaczego 7.13 i 7.31 to nie to samo'
   },
   {
     id: 'lesson-n8-czytanie-numeru',
@@ -549,9 +549,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Numeracja farb i diagnoza koloru',
     moduleSubtitle: 'Odczyt numeru',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'lesson-n7-podwojny-refleks',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Co oznacza 7.11'
   },
   {
     id: 'lesson-n9-separatory',
@@ -560,9 +560,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Numeracja farb i diagnoza koloru',
     moduleSubtitle: 'Odczyt numeru',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'lesson-n8-czytanie-numeru',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Czytanie całego numeru krok po kroku'
   },
   {
     id: 'lesson-n10-legenda-producenta',
@@ -571,9 +571,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Numeracja farb i diagnoza koloru',
     moduleSubtitle: 'Odczyt numeru',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'lesson-n9-separatory',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Separatory i nazwy stosowane przez marki'
   },
   {
     id: 'lesson-n11-rozpoznawanie-poziomow',
@@ -582,9 +582,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Numeracja farb i diagnoza koloru',
     moduleSubtitle: 'Diagnoza koloru',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'lesson-n10-legenda-producenta',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Legenda producenta'
   },
   {
     id: 'lesson-n12-poziom-a-refleks',
@@ -593,9 +593,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Numeracja farb i diagnoza koloru',
     moduleSubtitle: 'Diagnoza koloru',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'lesson-n11-rozpoznawanie-poziomow',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Rozpoznawanie poziomów 1–10'
   },
   {
     id: 'lesson-n13-sytuacje-kolorystyczne',
@@ -604,9 +604,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Numeracja farb i diagnoza koloru',
     moduleSubtitle: 'Diagnoza koloru',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'lesson-n12-poziom-a-refleks',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Poziom to nie refleks'
   },
   {
     id: 'lesson-n14-naturalny-odrost',
@@ -615,9 +615,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Numeracja farb i diagnoza koloru',
     moduleSubtitle: 'Diagnoza koloru',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'lesson-n13-sytuacje-kolorystyczne',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Co właściwie oceniamy na włosach klientki'
   },
   {
     id: 'lesson-n15-kolor-kosmetyczny',
@@ -626,9 +626,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Numeracja farb i diagnoza koloru',
     moduleSubtitle: 'Diagnoza koloru',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'lesson-n14-naturalny-odrost',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Naturalny odrost'
   },
   {
     id: 'lesson-n16-rozjasnione-strefy',
@@ -637,9 +637,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Numeracja farb i diagnoza koloru',
     moduleSubtitle: 'Diagnoza koloru',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'lesson-n15-kolor-kosmetyczny',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Kolor kosmetyczny a stan faktyczny'
   },
   {
     id: 'lesson-n17-procent-siwizny',
@@ -648,9 +648,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Numeracja farb i diagnoza koloru',
     moduleSubtitle: 'Diagnoza koloru',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'lesson-n16-rozjasnione-strefy',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Rozjaśnienia i różne poziomy na jednej głowie'
   },
   {
     id: 'lesson-n18-pelna-diagnoza-koloru',
@@ -659,9 +659,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Numeracja farb i diagnoza koloru',
     moduleSubtitle: 'Diagnoza koloru',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'lesson-n17-procent-siwizny',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Ocena procentu siwizny'
   },
   {
     id: 'lesson-n19-powtorka-mieszana',
@@ -670,9 +670,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Numeracja farb i diagnoza koloru',
     moduleSubtitle: 'Podsumowanie',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'lesson-n18-pelna-diagnoza-koloru',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Pełna diagnoza koloru'
   },
   {
     id: 'lesson-n20-sprawdzian-modulu',
@@ -681,9 +681,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Numeracja farb i diagnoza koloru',
     moduleSubtitle: 'Podsumowanie',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'lesson-n19-powtorka-mieszana',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Powtórka mieszana'
   },
   {
     id: 'oksydant-proporcja-11-5',
@@ -692,9 +692,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Oksydant — proporcje i mieszanie',
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'lesson-n20-sprawdzian-modulu',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Sprawdzian modułu'
   },
   {
     id: 'oksydant-gramy-szybko',
@@ -703,9 +703,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Oksydant — proporcje i mieszanie',
     moduleSubtitle: 'Ćwiczenia',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'oksydant-proporcja-11-5',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Proporcja 1:1,5 — farba do oksydantu'
   },
   {
     id: 'oksydant-polka-stezen',
@@ -714,9 +714,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Oksydant — proporcje i mieszanie',
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'oksydant-gramy-szybko',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Szybkie gramy: 15, 20, 25, 35'
   },
   {
     id: 'oksydant-mieszanie-7',
@@ -725,9 +725,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Oksydant — proporcje i mieszanie',
     moduleSubtitle: 'Ćwiczenia',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'oksydant-polka-stezen',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Półka stężeń: 1,5% · 3% · 6% · 9% · 12%'
   },
   {
     id: 'oksydant-sprawdzian',
@@ -736,9 +736,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Oksydant — proporcje i mieszanie',
     moduleSubtitle: 'Sprawdzian',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'oksydant-mieszanie-7',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Jak zrobić 7% z 6% i 9%'
   },
   {
     id: 'wlos-ksztalt-co-utrzymuje',
@@ -747,9 +747,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Włos, wiązania i zmiana kształtu',
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'oksydant-sprawdzian',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Sprawdzian: szybkie szacowanie'
   },
   {
     id: 'wlos-ksztalt-wodorowe',
@@ -758,9 +758,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Włos, wiązania i zmiana kształtu',
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'wlos-ksztalt-co-utrzymuje',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Co utrzymuje kształt włosa?'
   },
   {
     id: 'wlos-ksztalt-wilgoc-cieplo',
@@ -769,9 +769,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Włos, wiązania i zmiana kształtu',
     moduleSubtitle: 'Modelowanie',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'wlos-ksztalt-wodorowe',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Wiązania wodorowe'
   },
   {
     id: 'wlos-ksztalt-skret-po-walkach',
@@ -780,9 +780,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Włos, wiązania i zmiana kształtu',
     moduleSubtitle: 'Modelowanie',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'wlos-ksztalt-wilgoc-cieplo',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Wilgoć, ciepło i modelowanie'
   },
   {
     id: 'wlos-ksztalt-siarkowe',
@@ -791,9 +791,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Włos, wiązania i zmiana kształtu',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'wlos-ksztalt-skret-po-walkach',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Skręt po wałkach'
   },
   {
     id: 'wlos-ksztalt-redukcja-utrwalenie',
@@ -802,9 +802,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Włos, wiązania i zmiana kształtu',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'wlos-ksztalt-siarkowe',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Wiązania siarkowe'
   },
   {
     id: 'wlos-ksztalt-czasowa-czy-chemiczna',
@@ -813,9 +813,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Włos, wiązania i zmiana kształtu',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'wlos-ksztalt-redukcja-utrwalenie',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Redukcja i utrwalenie'
   },
   {
     id: 'wlos-kolor-melanina',
@@ -824,9 +824,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Teoria koloru włosa',
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
-    requiresLessonId: 'wlos-oslonka-kora-rdzen',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    locked: false,
+    requiresLessonId: 'wlos-ksztalt-czasowa-czy-chemiczna',
+    lockedReason: 'Najpierw ukończ: Czasowa czy chemiczna?'
   },
   {
     id: 'wlos-kolor-kolo-barw',
@@ -835,9 +835,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Teoria koloru włosa',
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'wlos-kolor-melanina',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Melanina — naturalny barwnik'
   },
   {
     id: 'wlos-kolor-neutralizacja',
@@ -846,9 +846,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Teoria koloru włosa',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'wlos-kolor-kolo-barw',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Koło barw'
   },
   {
     id: 'wlos-kolor-chlonnosc',
@@ -857,9 +857,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Teoria koloru włosa',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'wlos-kolor-neutralizacja',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Neutralizacja niepożądanych odcieni'
   },
   {
     id: 'wlos-kolor-ton-w-ton-plukanka',
@@ -868,9 +868,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Teoria koloru włosa',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'wlos-kolor-chlonnosc',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Chłonność przy farbowaniu'
   },
   {
     id: 'wlos-kolor-roslinna-vs-oksydacyjna',
@@ -879,9 +879,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Teoria koloru włosa',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'wlos-kolor-ton-w-ton-plukanka',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Ton w ton i płukanka'
   },
   {
     id: 'trwala-wodna-czy-trwala',
@@ -890,9 +890,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Trwała ondulacja — procedura',
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
-    requiresLessonId: 'wlos-ksztalt-redukcja-utrwalenie',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    locked: false,
+    requiresLessonId: 'wlos-kolor-roslinna-vs-oksydacyjna',
+    lockedReason: 'Najpierw ukończ: Farba roślinna czy oksydacyjna?'
   },
   {
     id: 'trwala-mycie-przed-po',
@@ -901,9 +901,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Trwała ondulacja — procedura',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'trwala-wodna-czy-trwala',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Ondulacja wodna czy trwała?'
   },
   {
     id: 'trwala-techniki-nawijania',
@@ -912,9 +912,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Trwała ondulacja — procedura',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'trwala-mycie-przed-po',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Mycie przed i po zabiegu'
   },
   {
     id: 'trwala-srednica-walkow',
@@ -923,9 +923,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Trwała ondulacja — procedura',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'trwala-techniki-nawijania',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Techniki nawijania'
   },
   {
     id: 'trwala-przybory-i-przebieg',
@@ -934,9 +934,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Trwała ondulacja — procedura',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'trwala-srednica-walkow',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Średnica wałków i spiralne'
   },
   {
     id: 'trwala-trwalosc-ulozenia',
@@ -945,9 +945,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Trwała ondulacja — procedura',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'trwala-przybory-i-przebieg',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Przybory i przebieg trwałej'
   },
   {
     id: 'bhp-po-co-higiena',
@@ -956,8 +956,9 @@ window.LessonsCatalog = [
     moduleTitle: 'BHP i higiena salonu',
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    locked: false,
+    requiresLessonId: 'trwala-trwalosc-ulozenia',
+    lockedReason: 'Najpierw ukończ: Trwałość ułożenia — decyzje',
   },
   {
     id: 'bhp-dezynfekcja-sterylizacja',
@@ -966,9 +967,9 @@ window.LessonsCatalog = [
     moduleTitle: 'BHP i higiena salonu',
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'bhp-po-co-higiena',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Po co higiena w salonie?'
   },
   {
     id: 'bhp-miejsca-ryzyka',
@@ -977,9 +978,9 @@ window.LessonsCatalog = [
     moduleTitle: 'BHP i higiena salonu',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'bhp-dezynfekcja-sterylizacja',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Dezynfekcja czy sterylizacja?'
   },
   {
     id: 'bhp-urzadzenia-prad',
@@ -988,9 +989,9 @@ window.LessonsCatalog = [
     moduleTitle: 'BHP i higiena salonu',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'bhp-miejsca-ryzyka',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Gdzie kryją się drobnoustroje?'
   },
   {
     id: 'bhp-salon-pracownik',
@@ -999,9 +1000,9 @@ window.LessonsCatalog = [
     moduleTitle: 'BHP i higiena salonu',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'bhp-urzadzenia-prad',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Prąd, woda i sprzęt'
   },
   {
     id: 'bhp-klient-choroby-alergie',
@@ -1010,9 +1011,9 @@ window.LessonsCatalog = [
     moduleTitle: 'BHP i higiena salonu',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'bhp-salon-pracownik',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Bezpieczny salon i obowiązki'
   },
   {
     id: 'strzyz-techniki-lista',
@@ -1021,8 +1022,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Strzyżenie — techniki i narzędzia',
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    locked: false,
+    requiresLessonId: 'bhp-klient-choroby-alergie',
+    lockedReason: 'Najpierw ukończ: Kiedy odmówić usługi?',
   },
   {
     id: 'strzyz-degazowanie',
@@ -1031,9 +1033,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Strzyżenie — techniki i narzędzia',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'strzyz-techniki-lista',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Techniki strzyżenia — lista'
   },
   {
     id: 'strzyz-cieniowanie',
@@ -1042,9 +1044,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Strzyżenie — techniki i narzędzia',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'strzyz-degazowanie',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Degażowanie'
   },
   {
     id: 'strzyz-rodzaje-nozyczek',
@@ -1053,9 +1055,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Strzyżenie — techniki i narzędzia',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'strzyz-cieniowanie',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Sposoby cieniowania'
   },
   {
     id: 'strzyz-maszynki',
@@ -1064,9 +1066,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Strzyżenie — techniki i narzędzia',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'strzyz-rodzaje-nozyczek',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Rodzaje nożyczek'
   },
   {
     id: 'strzyz-grzebienie-konserwacja',
@@ -1075,9 +1077,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Strzyżenie — techniki i narzędzia',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'strzyz-maszynki',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Maszynki i konturówka'
   },
   {
     id: 'prostowanie-sposoby',
@@ -1086,9 +1088,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Prostowanie włosów',
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'strzyz-grzebienie-konserwacja',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Grzebienie, konserwacja, brzytwa'
   },
   {
     id: 'prostowanie-prostownica-efekt',
@@ -1097,9 +1099,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Prostowanie włosów',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'prostowanie-sposoby',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Sposoby prostowania włosów'
   },
   {
     id: 'prostowanie-plytki-temperatura',
@@ -1108,9 +1110,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Prostowanie włosów',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'prostowanie-prostownica-efekt',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Prostownica: efekt nietrwały'
   },
   {
     id: 'prostowanie-suche-mokre',
@@ -1119,9 +1121,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Prostowanie włosów',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'prostowanie-plytki-temperatura',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Płytki, temperatura i termostat'
   },
   {
     id: 'prostowanie-chemiczne-mostki',
@@ -1130,9 +1132,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Prostowanie włosów',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'prostowanie-suche-mokre',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Prostownice: suche i mokre'
   },
   {
     id: 'balejaz-co-to',
@@ -1141,9 +1143,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Balejaż',
     moduleSubtitle: 'Podstawy',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'prostowanie-chemiczne-mostki',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Chemiczne prostowanie i mostki'
   },
   {
     id: 'balejaz-wybrane-pasma',
@@ -1152,9 +1154,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Balejaż',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'balejaz-co-to',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Co to jest balejaż?'
   },
   {
     id: 'balejaz-piec-krokow',
@@ -1163,9 +1165,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Balejaż',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'balejaz-wybrane-pasma',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Wybrane pasma, nie cała głowa'
   },
   {
     id: 'balejaz-produkt-i-folia',
@@ -1174,9 +1176,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Balejaż',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'balejaz-piec-krokow',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Pięć kroków balejażu'
   },
   {
     id: 'balejaz-konsultacja',
@@ -1185,9 +1187,9 @@ window.LessonsCatalog = [
     moduleTitle: 'Balejaż',
     moduleSubtitle: 'Zabiegi',
     rewardLabel: 'do 75 Kosmyków',
-    locked: true,
+    locked: false,
     requiresLessonId: 'balejaz-produkt-i-folia',
-    lockedReason: 'Wkrótce — na razie uczysz się regeneracji i budowy włosa'
+    lockedReason: 'Najpierw ukończ: Rozjaśniacz lub farba + folia'
   }
 
 ];
